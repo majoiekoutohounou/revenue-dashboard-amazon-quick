@@ -33,6 +33,8 @@ To connect the three tools, each deal is matched with the marketing leads and th
 
 The AI added up the rows correctly. The table was wrong for the question.
 
+The sales page of the dashboard reads the sales data alone. I built it that way because joining the three tools copies each deal.
+
 **It can also change a decision.** Average deal by company size, the two highest out of four:
 
 | Company size | Each deal counted once | AI answer |
