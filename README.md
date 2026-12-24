@@ -2,6 +2,11 @@
 
 **A training case in AI business analysis, built with Amazon Quick.** I made it during the AWS × Udacity program in August 2026. The company, NovaTech, and all its data are fictional.
 
+
+https://github.com/user-attachments/assets/55980065-e94d-4dee-a0b6-c34842f5656c
+
+
+
 ## The question
 
 Every Monday, the head of sales copies figures from three tools: sales, marketing and customer support. She wants one dashboard instead, and a chat where her team can ask questions in plain English.
